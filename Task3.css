@@ -1,0 +1,38 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  
+    margin:40px auto;
+    background-color:antiquewhite;
+    padding:20px;
+    border-radius:1-px;
+    height: 100%;
+      text-align: center;
+
+ 
+}
+input,select{
+    width:50%;
+    padding:10px;
+    margin:8px 0;
+    font-size:16px;
+   
+}
+button:hover{
+    background-color: rgb(22, 24, 24);
+}
+button{
+    color:rgb(69, 7, 253);
+    border-radius:40px;
+     width:50%;
+    padding:10px;
+    margin:8px 0;
+    font-size:16px;
+}
+footer{
+background-color: rgb(172, 185, 180);
+   text-align: center; 
+   margin-top: 300px;
+      width:100%;
+   padding:15px;
+   position:fixed;
+}
